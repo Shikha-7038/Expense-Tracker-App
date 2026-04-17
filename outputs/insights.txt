@@ -1,0 +1,8 @@
+EXPENSE TRACKER - INSIGHTS REPORT
+========================================
+Generated on: 2026-04-17 22:32:47
+========================================
+
+• [HIGHEST SPENDING] Your highest spending category is 'Bills' with Rs.105,251.00 total.
+• [DEFICIT] You have a monthly deficit of Rs.1,551.08. Consider reducing expenses.
+• [HIGH VALUE] You have 46 high-value transactions (top 10% of all expenses).

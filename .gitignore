@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables
+.env
+
+# IDE
+.spyderproject
+.spyproject
+.ropeproject
+.idea/
+.vscode/
+.mypy_cache/
+.pytest_cache/
+
+# Byte-compiled
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+*.tmp
+
+# Data files (optional - comment out if you want to include data)
+# *.csv

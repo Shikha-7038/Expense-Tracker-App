@@ -1,0 +1,501 @@
+Date,Category,Description,Amount,Type
+2024-01-02,Transport,Fuel,86,Expense
+2024-01-04,Transport,Uber ride,451,Expense
+2024-01-04,Entertainment,Netflix subscription,2161,Expense
+2024-01-04,Food,Restaurant dinner,482,Expense
+2024-01-08,Bills,Internet bill,1708,Expense
+2024-01-09,Food,Coffee shop,1246,Expense
+2024-01-09,Food,Pizza order,187,Expense
+2024-01-12,Freelance,Project payment,7392,Income
+2024-01-12,Freelance,Consulting fee,5792,Income
+2024-01-14,Transport,Metro card,222,Expense
+2024-01-14,Entertainment,Gaming,1566,Expense
+2024-01-14,Transport,Taxi,313,Expense
+2024-01-14,Bills,Electricity bill,2544,Expense
+2024-01-15,Food,Restaurant dinner,1363,Expense
+2024-01-15,Food,Restaurant dinner,1489,Expense
+2024-01-17,Shopping,Electronics,1979,Expense
+2024-01-17,Food,Coffee shop,418,Expense
+2024-01-17,Food,Lunch break,497,Expense
+2024-01-17,Entertainment,Movie ticket,1534,Expense
+2024-01-19,Healthcare,Medicine,1392,Expense
+2024-01-20,Food,Restaurant dinner,939,Expense
+2024-01-20,Food,Restaurant dinner,1213,Expense
+2024-01-22,Transport,Fuel,255,Expense
+2024-01-22,Transport,Taxi,178,Expense
+2024-01-23,Transport,Bus ticket,262,Expense
+2024-01-23,Transport,Uber ride,139,Expense
+2024-01-24,Shopping,Electronics,2570,Expense
+2024-01-24,Freelance,Project payment,6533,Income
+2024-01-24,Food,Lunch break,732,Expense
+2024-01-25,Food,Coffee shop,1063,Expense
+2024-01-25,Healthcare,Medicine,879,Expense
+2024-01-25,Healthcare,Gym membership,513,Expense
+2024-01-26,Shopping,Shoes,2429,Expense
+2024-01-27,Freelance,Project payment,6918,Income
+2024-01-27,Food,Pizza order,917,Expense
+2024-01-27,Food,Pizza order,1028,Expense
+2024-01-27,Entertainment,Netflix subscription,498,Expense
+2024-01-27,Bills,Electricity bill,1870,Expense
+2024-01-27,Food,Pizza order,726,Expense
+2024-01-30,Entertainment,Netflix subscription,1210,Expense
+2024-01-30,Food,Lunch break,1026,Expense
+2024-01-31,Shopping,Clothes,4158,Expense
+2024-01-31,Shopping,Electronics,1012,Expense
+2024-01-31,Salary,Bonus payment,36130,Income
+2024-02-01,Transport,Bus ticket,117,Expense
+2024-02-01,Gifts,Birthday gift,2145,Income
+2024-02-04,Food,Pizza order,224,Expense
+2024-02-04,Freelance,Project payment,6457,Income
+2024-02-05,Entertainment,Gaming,1699,Expense
+2024-02-05,Food,Pizza order,1346,Expense
+2024-02-05,Healthcare,Medicine,956,Expense
+2024-02-05,Entertainment,Gaming,1482,Expense
+2024-02-05,Freelance,Consulting fee,4286,Income
+2024-02-06,Shopping,Electronics,2367,Expense
+2024-02-07,Rent,Monthly rent payment,11680,Expense
+2024-02-07,Shopping,Shoes,1494,Expense
+2024-02-07,Transport,Fuel,250,Expense
+2024-02-07,Food,Lunch break,755,Expense
+2024-02-08,Rent,Apartment rent,11969,Expense
+2024-02-09,Education,Online class,529,Expense
+2024-02-13,Bills,Internet bill,783,Expense
+2024-02-14,Food,Coffee shop,973,Expense
+2024-02-14,Transport,Metro card,68,Expense
+2024-02-16,Rent,Apartment rent,9672,Expense
+2024-02-16,Salary,Bonus payment,38637,Income
+2024-02-16,Education,Course fee,969,Expense
+2024-02-16,Bills,Electricity bill,557,Expense
+2024-02-16,Shopping,Home decor,374,Expense
+2024-02-17,Salary,Bonus payment,38872,Income
+2024-02-20,Healthcare,Doctor visit,1531,Expense
+2024-02-21,Entertainment,Movie ticket,1205,Expense
+2024-02-21,Transport,Fuel,252,Expense
+2024-02-22,Bills,Electricity bill,1906,Expense
+2024-02-22,Shopping,Shoes,4667,Expense
+2024-02-22,Shopping,Clothes,2670,Expense
+2024-02-22,Food,Coffee shop,1403,Expense
+2024-02-23,Healthcare,Medicine,875,Expense
+2024-02-24,Transport,Bus ticket,205,Expense
+2024-02-25,Food,Grocery shopping,439,Expense
+2024-02-25,Transport,Fuel,304,Expense
+2024-02-27,Food,Lunch break,1465,Expense
+2024-02-27,Food,Restaurant dinner,373,Expense
+2024-02-28,Rent,Monthly rent payment,8308,Expense
+2024-02-28,Bills,Electricity bill,1170,Expense
+2024-02-28,Bills,Mobile recharge,2450,Expense
+2024-02-29,Food,Coffee shop,1150,Expense
+2024-02-29,Healthcare,Medicine,734,Expense
+2024-03-02,Bills,Internet bill,1792,Expense
+2024-03-02,Food,Lunch break,181,Expense
+2024-03-02,Salary,Monthly salary,44333,Income
+2024-03-03,Gifts,Festival bonus,1068,Income
+2024-03-03,Food,Lunch break,909,Expense
+2024-03-04,Freelance,Consulting fee,5100,Income
+2024-03-05,Freelance,Consulting fee,7262,Income
+2024-03-05,Entertainment,Movie ticket,1308,Expense
+2024-03-05,Food,Coffee shop,1371,Expense
+2024-03-06,Food,Pizza order,796,Expense
+2024-03-06,Shopping,Shoes,4703,Expense
+2024-03-06,Gifts,Cash gift,5618,Income
+2024-03-07,Shopping,Shoes,906,Expense
+2024-03-07,Transport,Uber ride,486,Expense
+2024-03-07,Entertainment,Movie ticket,1735,Expense
+2024-03-08,Bills,Internet bill,2838,Expense
+2024-03-08,Food,Pizza order,537,Expense
+2024-03-09,Healthcare,Doctor visit,1158,Expense
+2024-03-09,Food,Grocery shopping,1168,Expense
+2024-03-10,Food,Grocery shopping,1778,Expense
+2024-03-11,Food,Grocery shopping,1017,Expense
+2024-03-12,Entertainment,Netflix subscription,692,Expense
+2024-03-13,Food,Lunch break,644,Expense
+2024-03-13,Food,Lunch break,389,Expense
+2024-03-14,Food,Lunch break,555,Expense
+2024-03-14,Food,Pizza order,1092,Expense
+2024-03-14,Healthcare,Doctor visit,1588,Expense
+2024-03-15,Food,Grocery shopping,893,Expense
+2024-03-16,Bills,Internet bill,8198,Expense
+2024-03-17,Transport,Taxi,267,Expense
+2024-03-18,Food,Pizza order,1202,Expense
+2024-03-20,Salary,Monthly salary,38878,Income
+2024-03-20,Food,Lunch break,699,Expense
+2024-03-21,Food,Grocery shopping,1090,Expense
+2024-03-22,Shopping,Electronics,2987,Expense
+2024-03-22,Bills,Internet bill,2444,Expense
+2024-03-23,Food,Coffee shop,1101,Expense
+2024-03-23,Bills,Electricity bill,2759,Expense
+2024-03-24,Transport,Uber ride,127,Expense
+2024-03-25,Bills,Internet bill,678,Expense
+2024-03-28,Food,Lunch break,1298,Expense
+2024-03-28,Shopping,Clothes,2965,Expense
+2024-03-29,Entertainment,Gaming,913,Expense
+2024-03-30,Food,Lunch break,309,Expense
+2024-03-30,Shopping,Home decor,3521,Expense
+2024-03-30,Transport,Uber ride,448,Expense
+2024-03-30,Food,Lunch break,1140,Expense
+2024-03-31,Freelance,Consulting fee,7144,Income
+2024-04-01,Food,Grocery shopping,247,Expense
+2024-04-03,Food,Coffee shop,826,Expense
+2024-04-05,Shopping,Home decor,901,Expense
+2024-04-08,Food,Restaurant dinner,331,Expense
+2024-04-08,Shopping,Home decor,2267,Expense
+2024-04-08,Food,Lunch break,1041,Expense
+2024-04-11,Food,Pizza order,363,Expense
+2024-04-11,Food,Coffee shop,144,Expense
+2024-04-12,Bills,Electricity bill,1066,Expense
+2024-04-12,Food,Restaurant dinner,1154,Expense
+2024-04-12,Bills,Internet bill,2385,Expense
+2024-04-12,Healthcare,Doctor visit,1472,Expense
+2024-04-14,Shopping,Home decor,2362,Expense
+2024-04-14,Transport,Metro card,645,Expense
+2024-04-15,Healthcare,Gym membership,997,Expense
+2024-04-16,Entertainment,Netflix subscription,1765,Expense
+2024-04-18,Salary,Bonus payment,38295,Income
+2024-04-20,Healthcare,Gym membership,1323,Expense
+2024-04-20,Transport,Fuel,474,Expense
+2024-04-22,Freelance,Consulting fee,5917,Income
+2024-04-22,Shopping,Clothes,658,Expense
+2024-04-22,Transport,Uber ride,162,Expense
+2024-04-23,Shopping,Home decor,4003,Expense
+2024-04-24,Shopping,Electronics,529,Expense
+2024-04-24,Food,Restaurant dinner,445,Expense
+2024-04-25,Bills,Water bill,2058,Expense
+2024-04-26,Bills,Electricity bill,2277,Expense
+2024-04-26,Transport,Fuel,400,Expense
+2024-04-27,Food,Pizza order,114,Expense
+2024-04-28,Transport,Uber ride,98,Expense
+2024-05-01,Transport,Fuel,203,Expense
+2024-05-02,Food,Restaurant dinner,318,Expense
+2024-05-03,Bills,Mobile recharge,924,Expense
+2024-05-04,Food,Grocery shopping,1137,Expense
+2024-05-04,Food,Pizza order,3829,Expense
+2024-05-04,Gifts,Cash gift,2812,Income
+2024-05-04,Rent,Apartment rent,8592,Expense
+2024-05-05,Rent,Room rent,10681,Expense
+2024-05-06,Shopping,Home decor,870,Expense
+2024-05-07,Food,Lunch break,902,Expense
+2024-05-08,Food,Restaurant dinner,1178,Expense
+2024-05-09,Bills,Mobile recharge,1962,Expense
+2024-05-09,Healthcare,Medicine,2685,Expense
+2024-05-10,Food,Lunch break,2723,Expense
+2024-05-11,Bills,Water bill,2501,Expense
+2024-05-13,Shopping,Clothes,2135,Expense
+2024-05-14,Bills,Water bill,2254,Expense
+2024-05-14,Bills,Mobile recharge,2327,Expense
+2024-05-15,Bills,Water bill,2151,Expense
+2024-05-16,Freelance,Project payment,4473,Income
+2024-05-18,Salary,Monthly salary,39450,Income
+2024-05-20,Shopping,Shoes,669,Expense
+2024-05-20,Transport,Fuel,385,Expense
+2024-05-22,Food,Coffee shop,1248,Expense
+2024-05-24,Bills,Water bill,2904,Expense
+2024-05-24,Bills,Internet bill,2559,Expense
+2024-05-24,Transport,Taxi,416,Expense
+2024-05-25,Rent,Room rent,10626,Expense
+2024-05-26,Transport,Taxi,394,Expense
+2024-05-26,Entertainment,Concert ticket,1835,Expense
+2024-05-27,Freelance,Consulting fee,2647,Income
+2024-05-27,Transport,Uber ride,350,Expense
+2024-05-27,Shopping,Home decor,1494,Expense
+2024-05-27,Food,Coffee shop,1435,Expense
+2024-05-27,Transport,Uber ride,377,Expense
+2024-05-27,Shopping,Clothes,3480,Expense
+2024-05-28,Food,Grocery shopping,92,Expense
+2024-05-28,Transport,Bus ticket,23,Expense
+2024-05-29,Food,Coffee shop,640,Expense
+2024-05-31,Food,Lunch break,725,Expense
+2024-06-01,Food,Grocery shopping,659,Expense
+2024-06-01,Healthcare,Gym membership,1078,Expense
+2024-06-02,Food,Grocery shopping,1190,Expense
+2024-06-02,Entertainment,Gaming,1465,Expense
+2024-06-03,Food,Pizza order,837,Expense
+2024-06-03,Healthcare,Medicine,1552,Expense
+2024-06-06,Food,Pizza order,543,Expense
+2024-06-07,Freelance,Project payment,8425,Income
+2024-06-07,Freelance,Project payment,7721,Income
+2024-06-07,Bills,Internet bill,636,Expense
+2024-06-07,Food,Coffee shop,488,Expense
+2024-06-09,Food,Lunch break,376,Expense
+2024-06-09,Shopping,Shoes,3266,Expense
+2024-06-10,Salary,Bonus payment,38346,Income
+2024-06-10,Transport,Taxi,53,Expense
+2024-06-10,Food,Coffee shop,1072,Expense
+2024-06-12,Food,Restaurant dinner,1312,Expense
+2024-06-12,Food,Grocery shopping,300,Expense
+2024-06-13,Shopping,Home decor,738,Expense
+2024-06-15,Bills,Water bill,1701,Expense
+2024-06-15,Food,Restaurant dinner,484,Expense
+2024-06-16,Transport,Bus ticket,470,Expense
+2024-06-18,Food,Grocery shopping,989,Expense
+2024-06-18,Shopping,Clothes,3884,Expense
+2024-06-18,Shopping,Clothes,3612,Expense
+2024-06-19,Food,Restaurant dinner,1409,Expense
+2024-06-19,Transport,Uber ride,1409,Expense
+2024-06-19,Bills,Electricity bill,812,Expense
+2024-06-20,Food,Grocery shopping,531,Expense
+2024-06-20,Transport,Metro card,296,Expense
+2024-06-21,Food,Restaurant dinner,828,Expense
+2024-06-21,Shopping,Shoes,3512,Expense
+2024-06-22,Freelance,Consulting fee,6064,Income
+2024-06-23,Food,Restaurant dinner,1270,Expense
+2024-06-24,Entertainment,Netflix subscription,1484,Expense
+2024-06-25,Transport,Taxi,165,Expense
+2024-06-25,Freelance,Project payment,3071,Income
+2024-06-25,Freelance,Project payment,8591,Income
+2024-06-26,Salary,Monthly salary,43501,Income
+2024-06-28,Food,Coffee shop,343,Expense
+2024-06-29,Shopping,Electronics,2419,Expense
+2024-06-29,Food,Coffee shop,848,Expense
+2024-06-30,Transport,Uber ride,259,Expense
+2024-07-02,Food,Restaurant dinner,561,Expense
+2024-07-04,Food,Restaurant dinner,1454,Expense
+2024-07-04,Food,Pizza order,333,Expense
+2024-07-05,Entertainment,Movie ticket,1635,Expense
+2024-07-06,Transport,Uber ride,352,Expense
+2024-07-07,Shopping,Shoes,4872,Expense
+2024-07-07,Healthcare,Doctor visit,357,Expense
+2024-07-08,Transport,Taxi,186,Expense
+2024-07-08,Shopping,Electronics,4625,Expense
+2024-07-09,Bills,Mobile recharge,2778,Expense
+2024-07-09,Transport,Taxi,59,Expense
+2024-07-10,Gifts,Festival bonus,2066,Income
+2024-07-11,Food,Grocery shopping,1405,Expense
+2024-07-11,Food,Lunch break,420,Expense
+2024-07-12,Entertainment,Concert ticket,214,Expense
+2024-07-13,Food,Coffee shop,849,Expense
+2024-07-13,Freelance,Consulting fee,7134,Income
+2024-07-14,Healthcare,Doctor visit,960,Expense
+2024-07-14,Gifts,Cash gift,2673,Income
+2024-07-16,Gifts,Festival bonus,2035,Income
+2024-07-16,Gifts,Birthday gift,1123,Income
+2024-07-18,Healthcare,Medicine,289,Expense
+2024-07-20,Entertainment,Movie ticket,1590,Expense
+2024-07-20,Transport,Fuel,193,Expense
+2024-07-20,Entertainment,Netflix subscription,593,Expense
+2024-07-21,Food,Lunch break,56,Expense
+2024-07-22,Salary,Monthly salary,38249,Income
+2024-07-22,Bills,Mobile recharge,1263,Expense
+2024-07-22,Food,Grocery shopping,881,Expense
+2024-07-24,Rent,Monthly rent payment,10363,Expense
+2024-07-26,Entertainment,Concert ticket,100,Expense
+2024-07-27,Shopping,Electronics,4096,Expense
+2024-07-28,Food,Lunch break,820,Expense
+2024-07-29,Entertainment,Movie ticket,1352,Expense
+2024-07-30,Food,Coffee shop,730,Expense
+2024-07-31,Transport,Uber ride,297,Expense
+2024-07-31,Shopping,Home decor,4208,Expense
+2024-07-31,Transport,Uber ride,423,Expense
+2024-07-31,Shopping,Electronics,4057,Expense
+2024-08-02,Food,Lunch break,377,Expense
+2024-08-04,Food,Pizza order,997,Expense
+2024-08-04,Entertainment,Gaming,888,Expense
+2024-08-05,Food,Restaurant dinner,510,Expense
+2024-08-05,Food,Pizza order,1475,Expense
+2024-08-07,Food,Coffee shop,772,Expense
+2024-08-08,Bills,Water bill,2984,Expense
+2024-08-08,Shopping,Home decor,1678,Expense
+2024-08-11,Shopping,Electronics,4389,Expense
+2024-08-11,Education,Books,1200,Expense
+2024-08-11,Healthcare,Doctor visit,1413,Expense
+2024-08-11,Healthcare,Medicine,698,Expense
+2024-08-12,Entertainment,Netflix subscription,1348,Expense
+2024-08-12,Food,Restaurant dinner,131,Expense
+2024-08-13,Food,Grocery shopping,1690,Expense
+2024-08-13,Transport,Metro card,97,Expense
+2024-08-14,Bills,Electricity bill,2754,Expense
+2024-08-14,Transport,Metro card,129,Expense
+2024-08-15,Food,Pizza order,663,Expense
+2024-08-15,Shopping,Electronics,3877,Expense
+2024-08-16,Entertainment,Concert ticket,1540,Expense
+2024-08-16,Food,Coffee shop,772,Expense
+2024-08-17,Bills,Water bill,881,Expense
+2024-08-18,Education,Books,1470,Expense
+2024-08-20,Transport,Bus ticket,393,Expense
+2024-08-20,Food,Pizza order,900,Expense
+2024-08-20,Transport,Taxi,403,Expense
+2024-08-20,Food,Coffee shop,566,Expense
+2024-08-21,Food,Lunch break,1105,Expense
+2024-08-22,Food,Pizza order,1073,Expense
+2024-08-22,Shopping,Clothes,4812,Expense
+2024-08-22,Transport,Uber ride,404,Expense
+2024-08-23,Food,Lunch break,771,Expense
+2024-08-24,Salary,Bonus payment,37522,Income
+2024-08-24,Transport,Taxi,116,Expense
+2024-08-24,Transport,Taxi,493,Expense
+2024-08-25,Education,Books,1451,Expense
+2024-08-25,Food,Restaurant dinner,1292,Expense
+2024-08-26,Transport,Fuel,227,Expense
+2024-08-26,Food,Restaurant dinner,1011,Expense
+2024-08-27,Rent,Monthly rent payment,9263,Expense
+2024-08-29,Food,Lunch break,1199,Expense
+2024-08-30,Food,Restaurant dinner,1374,Expense
+2024-08-30,Shopping,Shoes,4820,Expense
+2024-08-30,Bills,Water bill,1279,Expense
+2024-08-30,Food,Grocery shopping,511,Expense
+2024-09-01,Transport,Bus ticket,305,Expense
+2024-09-02,Entertainment,Movie ticket,1675,Expense
+2024-09-02,Education,Course fee,718,Expense
+2024-09-03,Food,Grocery shopping,871,Expense
+2024-09-03,Freelance,Consulting fee,4417,Income
+2024-09-04,Food,Coffee shop,1452,Expense
+2024-09-05,Shopping,Clothes,3592,Expense
+2024-09-06,Entertainment,Movie ticket,1529,Expense
+2024-09-06,Food,Coffee shop,942,Expense
+2024-09-07,Food,Pizza order,1160,Expense
+2024-09-07,Entertainment,Gaming,592,Expense
+2024-09-07,Food,Pizza order,1095,Expense
+2024-09-08,Shopping,Clothes,3833,Expense
+2024-09-11,Education,Books,1417,Expense
+2024-09-12,Shopping,Electronics,622,Expense
+2024-09-13,Bills,Mobile recharge,2579,Expense
+2024-09-15,Food,Restaurant dinner,1149,Expense
+2024-09-15,Shopping,Shoes,520,Expense
+2024-09-16,Food,Pizza order,995,Expense
+2024-09-17,Shopping,Shoes,3603,Expense
+2024-09-17,Bills,Mobile recharge,1059,Expense
+2024-09-19,Entertainment,Movie ticket,1025,Expense
+2024-09-20,Food,Lunch break,1420,Expense
+2024-09-20,Healthcare,Gym membership,202,Expense
+2024-09-22,Food,Grocery shopping,387,Expense
+2024-09-22,Food,Pizza order,219,Expense
+2024-09-23,Transport,Taxi,368,Expense
+2024-09-25,Entertainment,Netflix subscription,305,Expense
+2024-09-25,Food,Pizza order,202,Expense
+2024-09-25,Food,Grocery shopping,685,Expense
+2024-09-25,Shopping,Electronics,3314,Expense
+2024-09-26,Transport,Taxi,108,Expense
+2024-09-27,Food,Pizza order,1183,Expense
+2024-09-27,Transport,Fuel,417,Expense
+2024-09-28,Entertainment,Netflix subscription,1955,Expense
+2024-09-28,Food,Grocery shopping,909,Expense
+2024-09-28,Entertainment,Netflix subscription,658,Expense
+2024-09-29,Transport,Fuel,137,Expense
+2024-10-01,Bills,Water bill,1280,Expense
+2024-10-01,Freelance,Consulting fee,2140,Income
+2024-10-02,Bills,Internet bill,2736,Expense
+2024-10-02,Food,Restaurant dinner,593,Expense
+2024-10-03,Freelance,Project payment,9556,Income
+2024-10-04,Food,Restaurant dinner,190,Expense
+2024-10-05,Transport,Metro card,497,Expense
+2024-10-05,Shopping,Home decor,12355,Expense
+2024-10-08,Entertainment,Concert ticket,1925,Expense
+2024-10-09,Food,Pizza order,885,Expense
+2024-10-09,Transport,Taxi,164,Expense
+2024-10-10,Entertainment,Netflix subscription,971,Expense
+2024-10-10,Food,Restaurant dinner,627,Expense
+2024-10-10,Food,Pizza order,1283,Expense
+2024-10-11,Food,Coffee shop,441,Expense
+2024-10-12,Entertainment,Concert ticket,895,Expense
+2024-10-12,Shopping,Electronics,2527,Expense
+2024-10-12,Food,Coffee shop,298,Expense
+2024-10-13,Education,Online class,1132,Expense
+2024-10-13,Rent,Monthly rent payment,11305,Expense
+2024-10-13,Healthcare,Medicine,1851,Expense
+2024-10-16,Healthcare,Doctor visit,1793,Expense
+2024-10-16,Bills,Mobile recharge,1922,Expense
+2024-10-17,Food,Restaurant dinner,364,Expense
+2024-10-18,Salary,Bonus payment,42195,Income
+2024-10-18,Shopping,Shoes,3304,Expense
+2024-10-20,Food,Lunch break,928,Expense
+2024-10-20,Food,Grocery shopping,1030,Expense
+2024-10-21,Transport,Bus ticket,227,Expense
+2024-10-21,Food,Coffee shop,1476,Expense
+2024-10-22,Entertainment,Concert ticket,1477,Expense
+2024-10-22,Food,Grocery shopping,155,Expense
+2024-10-22,Entertainment,Concert ticket,416,Expense
+2024-10-22,Food,Coffee shop,408,Expense
+2024-10-23,Food,Coffee shop,688,Expense
+2024-10-27,Freelance,Consulting fee,8264,Income
+2024-10-27,Bills,Internet bill,2789,Expense
+2024-10-27,Food,Coffee shop,918,Expense
+2024-10-30,Transport,Bus ticket,444,Expense
+2024-10-31,Shopping,Shoes,894,Expense
+2024-11-01,Rent,Apartment rent,11961,Expense
+2024-11-01,Food,Lunch break,157,Expense
+2024-11-02,Transport,Fuel,29,Expense
+2024-11-04,Shopping,Home decor,1565,Expense
+2024-11-05,Transport,Taxi,426,Expense
+2024-11-05,Food,Lunch break,138,Expense
+2024-11-05,Rent,Room rent,8617,Expense
+2024-11-05,Food,Lunch break,237,Expense
+2024-11-06,Bills,Mobile recharge,1397,Expense
+2024-11-06,Bills,Internet bill,1672,Expense
+2024-11-07,Shopping,Electronics,4575,Expense
+2024-11-08,Rent,Apartment rent,11921,Expense
+2024-11-08,Healthcare,Gym membership,349,Expense
+2024-11-09,Bills,Water bill,2567,Expense
+2024-11-10,Entertainment,Movie ticket,887,Expense
+2024-11-10,Shopping,Home decor,13773,Expense
+2024-11-10,Entertainment,Concert ticket,1129,Expense
+2024-11-11,Bills,Water bill,2704,Expense
+2024-11-12,Rent,Monthly rent payment,10824,Expense
+2024-11-13,Food,Lunch break,1396,Expense
+2024-11-15,Shopping,Clothes,1173,Expense
+2024-11-16,Food,Grocery shopping,1402,Expense
+2024-11-16,Shopping,Home decor,4753,Expense
+2024-11-17,Shopping,Clothes,3162,Expense
+2024-11-17,Transport,Bus ticket,245,Expense
+2024-11-18,Shopping,Home decor,2160,Expense
+2024-11-19,Entertainment,Netflix subscription,595,Expense
+2024-11-19,Transport,Fuel,160,Expense
+2024-11-22,Food,Coffee shop,572,Expense
+2024-11-22,Food,Grocery shopping,1117,Expense
+2024-11-22,Healthcare,Doctor visit,1205,Expense
+2024-11-23,Entertainment,Concert ticket,507,Expense
+2024-11-23,Food,Grocery shopping,613,Expense
+2024-11-24,Rent,Monthly rent payment,9520,Expense
+2024-11-25,Shopping,Shoes,4496,Expense
+2024-11-25,Bills,Electricity bill,1023,Expense
+2024-11-26,Shopping,Home decor,4365,Expense
+2024-11-26,Bills,Mobile recharge,1467,Expense
+2024-11-28,Transport,Bus ticket,153,Expense
+2024-11-28,Transport,Bus ticket,141,Expense
+2024-11-29,Food,Pizza order,1221,Expense
+2024-11-29,Entertainment,Movie ticket,1195,Expense
+2024-11-30,Gifts,Festival bonus,629,Income
+2024-11-30,Healthcare,Gym membership,442,Expense
+2024-12-01,Food,Lunch break,1340,Expense
+2024-12-03,Entertainment,Movie ticket,1349,Expense
+2024-12-03,Food,Lunch break,1436,Expense
+2024-12-04,Shopping,Electronics,1908,Expense
+2024-12-04,Transport,Taxi,535,Expense
+2024-12-05,Food,Pizza order,422,Expense
+2024-12-05,Food,Coffee shop,1775,Expense
+2024-12-06,Salary,Monthly salary,52185,Income
+2024-12-07,Entertainment,Gaming,1617,Expense
+2024-12-08,Healthcare,Doctor visit,2418,Expense
+2024-12-09,Shopping,Shoes,4924,Expense
+2024-12-09,Food,Coffee shop,1006,Expense
+2024-12-10,Shopping,Electronics,679,Expense
+2024-12-10,Shopping,Home decor,1307,Expense
+2024-12-12,Bills,Mobile recharge,2765,Expense
+2024-12-12,Bills,Mobile recharge,1575,Expense
+2024-12-13,Bills,Electricity bill,1378,Expense
+2024-12-13,Gifts,Birthday gift,3504,Income
+2024-12-14,Salary,Bonus payment,57522,Income
+2024-12-14,Bills,Mobile recharge,3508,Expense
+2024-12-14,Entertainment,Concert ticket,470,Expense
+2024-12-14,Bills,Internet bill,677,Expense
+2024-12-15,Freelance,Project payment,6003,Income
+2024-12-15,Food,Coffee shop,1617,Expense
+2024-12-16,Rent,Monthly rent payment,14102,Expense
+2024-12-17,Shopping,Clothes,2358,Expense
+2024-12-19,Food,Grocery shopping,850,Expense
+2024-12-19,Shopping,Home decor,3636,Expense
+2024-12-20,Transport,Taxi,79,Expense
+2024-12-20,Food,Coffee shop,1831,Expense
+2024-12-21,Education,Course fee,1696,Expense
+2024-12-22,Food,Pizza order,1885,Expense
+2024-12-22,Food,Coffee shop,403,Expense
+2024-12-22,Food,Pizza order,1597,Expense
+2024-12-23,Food,Coffee shop,1084,Expense
+2024-12-24,Food,Lunch break,1046,Expense
+2024-12-24,Transport,Bus ticket,206,Expense
+2024-12-25,Food,Grocery shopping,167,Expense
+2024-12-27,Rent,Room rent,22139,Expense
+2024-12-27,Food,Coffee shop,616,Expense
+2024-12-28,Food,Restaurant dinner,533,Expense
+2024-12-28,Food,Restaurant dinner,646,Expense
+2024-12-28,Entertainment,Netflix subscription,1393,Expense
+2024-12-30,Shopping,Electronics,2113,Expense
+2024-12-30,Healthcare,Doctor visit,2525,Expense

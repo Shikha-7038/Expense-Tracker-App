@@ -1,0 +1,501 @@
+Date,Category,Description,Amount,Type,Year,Month,Month_Name,Day,Weekday,Week_Number,Quarter,Is_High_Value
+2024-01-02,Transport,Fuel,86,Expense,2024,1,January,2,Tuesday,1,1,False
+2024-01-04,Transport,Uber Ride,451,Expense,2024,1,January,4,Thursday,1,1,False
+2024-01-04,Entertainment,Netflix Subscription,2161,Expense,2024,1,January,4,Thursday,1,1,False
+2024-01-04,Food,Restaurant Dinner,482,Expense,2024,1,January,4,Thursday,1,1,False
+2024-01-08,Bills,Internet Bill,1708,Expense,2024,1,January,8,Monday,2,1,False
+2024-01-09,Food,Coffee Shop,1246,Expense,2024,1,January,9,Tuesday,2,1,False
+2024-01-09,Food,Pizza Order,187,Expense,2024,1,January,9,Tuesday,2,1,False
+2024-01-12,Freelance,Project Payment,7392,Income,2024,1,January,12,Friday,2,1,False
+2024-01-12,Freelance,Consulting Fee,5792,Income,2024,1,January,12,Friday,2,1,False
+2024-01-14,Transport,Metro Card,222,Expense,2024,1,January,14,Sunday,2,1,False
+2024-01-14,Entertainment,Gaming,1566,Expense,2024,1,January,14,Sunday,2,1,False
+2024-01-14,Transport,Taxi,313,Expense,2024,1,January,14,Sunday,2,1,False
+2024-01-14,Bills,Electricity Bill,2544,Expense,2024,1,January,14,Sunday,2,1,False
+2024-01-15,Food,Restaurant Dinner,1363,Expense,2024,1,January,15,Monday,3,1,False
+2024-01-15,Food,Restaurant Dinner,1489,Expense,2024,1,January,15,Monday,3,1,False
+2024-01-17,Shopping,Electronics,1979,Expense,2024,1,January,17,Wednesday,3,1,False
+2024-01-17,Food,Coffee Shop,418,Expense,2024,1,January,17,Wednesday,3,1,False
+2024-01-17,Food,Lunch Break,497,Expense,2024,1,January,17,Wednesday,3,1,False
+2024-01-17,Entertainment,Movie Ticket,1534,Expense,2024,1,January,17,Wednesday,3,1,False
+2024-01-19,Healthcare,Medicine,1392,Expense,2024,1,January,19,Friday,3,1,False
+2024-01-20,Food,Restaurant Dinner,939,Expense,2024,1,January,20,Saturday,3,1,False
+2024-01-20,Food,Restaurant Dinner,1213,Expense,2024,1,January,20,Saturday,3,1,False
+2024-01-22,Transport,Fuel,255,Expense,2024,1,January,22,Monday,4,1,False
+2024-01-22,Transport,Taxi,178,Expense,2024,1,January,22,Monday,4,1,False
+2024-01-23,Transport,Bus Ticket,262,Expense,2024,1,January,23,Tuesday,4,1,False
+2024-01-23,Transport,Uber Ride,139,Expense,2024,1,January,23,Tuesday,4,1,False
+2024-01-24,Shopping,Electronics,2570,Expense,2024,1,January,24,Wednesday,4,1,False
+2024-01-24,Freelance,Project Payment,6533,Income,2024,1,January,24,Wednesday,4,1,False
+2024-01-24,Food,Lunch Break,732,Expense,2024,1,January,24,Wednesday,4,1,False
+2024-01-25,Food,Coffee Shop,1063,Expense,2024,1,January,25,Thursday,4,1,False
+2024-01-25,Healthcare,Medicine,879,Expense,2024,1,January,25,Thursday,4,1,False
+2024-01-25,Healthcare,Gym Membership,513,Expense,2024,1,January,25,Thursday,4,1,False
+2024-01-26,Shopping,Shoes,2429,Expense,2024,1,January,26,Friday,4,1,False
+2024-01-27,Freelance,Project Payment,6918,Income,2024,1,January,27,Saturday,4,1,False
+2024-01-27,Food,Pizza Order,917,Expense,2024,1,January,27,Saturday,4,1,False
+2024-01-27,Food,Pizza Order,1028,Expense,2024,1,January,27,Saturday,4,1,False
+2024-01-27,Entertainment,Netflix Subscription,498,Expense,2024,1,January,27,Saturday,4,1,False
+2024-01-27,Bills,Electricity Bill,1870,Expense,2024,1,January,27,Saturday,4,1,False
+2024-01-27,Food,Pizza Order,726,Expense,2024,1,January,27,Saturday,4,1,False
+2024-01-30,Entertainment,Netflix Subscription,1210,Expense,2024,1,January,30,Tuesday,5,1,False
+2024-01-30,Food,Lunch Break,1026,Expense,2024,1,January,30,Tuesday,5,1,False
+2024-01-31,Shopping,Clothes,4158,Expense,2024,1,January,31,Wednesday,5,1,True
+2024-01-31,Shopping,Electronics,1012,Expense,2024,1,January,31,Wednesday,5,1,False
+2024-01-31,Salary,Bonus Payment,36130,Income,2024,1,January,31,Wednesday,5,1,False
+2024-02-01,Transport,Bus Ticket,117,Expense,2024,2,February,1,Thursday,5,1,False
+2024-02-01,Gifts,Birthday Gift,2145,Income,2024,2,February,1,Thursday,5,1,False
+2024-02-04,Food,Pizza Order,224,Expense,2024,2,February,4,Sunday,5,1,False
+2024-02-04,Freelance,Project Payment,6457,Income,2024,2,February,4,Sunday,5,1,False
+2024-02-05,Entertainment,Gaming,1699,Expense,2024,2,February,5,Monday,6,1,False
+2024-02-05,Food,Pizza Order,1346,Expense,2024,2,February,5,Monday,6,1,False
+2024-02-05,Healthcare,Medicine,956,Expense,2024,2,February,5,Monday,6,1,False
+2024-02-05,Entertainment,Gaming,1482,Expense,2024,2,February,5,Monday,6,1,False
+2024-02-05,Freelance,Consulting Fee,4286,Income,2024,2,February,5,Monday,6,1,False
+2024-02-06,Shopping,Electronics,2367,Expense,2024,2,February,6,Tuesday,6,1,False
+2024-02-07,Rent,Monthly Rent Payment,11680,Expense,2024,2,February,7,Wednesday,6,1,True
+2024-02-07,Shopping,Shoes,1494,Expense,2024,2,February,7,Wednesday,6,1,False
+2024-02-07,Transport,Fuel,250,Expense,2024,2,February,7,Wednesday,6,1,False
+2024-02-07,Food,Lunch Break,755,Expense,2024,2,February,7,Wednesday,6,1,False
+2024-02-08,Rent,Apartment Rent,11969,Expense,2024,2,February,8,Thursday,6,1,True
+2024-02-09,Education,Online Class,529,Expense,2024,2,February,9,Friday,6,1,False
+2024-02-13,Bills,Internet Bill,783,Expense,2024,2,February,13,Tuesday,7,1,False
+2024-02-14,Food,Coffee Shop,973,Expense,2024,2,February,14,Wednesday,7,1,False
+2024-02-14,Transport,Metro Card,68,Expense,2024,2,February,14,Wednesday,7,1,False
+2024-02-16,Rent,Apartment Rent,9672,Expense,2024,2,February,16,Friday,7,1,True
+2024-02-16,Salary,Bonus Payment,38637,Income,2024,2,February,16,Friday,7,1,False
+2024-02-16,Education,Course Fee,969,Expense,2024,2,February,16,Friday,7,1,False
+2024-02-16,Bills,Electricity Bill,557,Expense,2024,2,February,16,Friday,7,1,False
+2024-02-16,Shopping,Home Decor,374,Expense,2024,2,February,16,Friday,7,1,False
+2024-02-17,Salary,Bonus Payment,38872,Income,2024,2,February,17,Saturday,7,1,False
+2024-02-20,Healthcare,Doctor Visit,1531,Expense,2024,2,February,20,Tuesday,8,1,False
+2024-02-21,Entertainment,Movie Ticket,1205,Expense,2024,2,February,21,Wednesday,8,1,False
+2024-02-21,Transport,Fuel,252,Expense,2024,2,February,21,Wednesday,8,1,False
+2024-02-22,Bills,Electricity Bill,1906,Expense,2024,2,February,22,Thursday,8,1,False
+2024-02-22,Shopping,Shoes,4667,Expense,2024,2,February,22,Thursday,8,1,True
+2024-02-22,Shopping,Clothes,2670,Expense,2024,2,February,22,Thursday,8,1,False
+2024-02-22,Food,Coffee Shop,1403,Expense,2024,2,February,22,Thursday,8,1,False
+2024-02-23,Healthcare,Medicine,875,Expense,2024,2,February,23,Friday,8,1,False
+2024-02-24,Transport,Bus Ticket,205,Expense,2024,2,February,24,Saturday,8,1,False
+2024-02-25,Food,Grocery Shopping,439,Expense,2024,2,February,25,Sunday,8,1,False
+2024-02-25,Transport,Fuel,304,Expense,2024,2,February,25,Sunday,8,1,False
+2024-02-27,Food,Lunch Break,1465,Expense,2024,2,February,27,Tuesday,9,1,False
+2024-02-27,Food,Restaurant Dinner,373,Expense,2024,2,February,27,Tuesday,9,1,False
+2024-02-28,Rent,Monthly Rent Payment,8308,Expense,2024,2,February,28,Wednesday,9,1,True
+2024-02-28,Bills,Electricity Bill,1170,Expense,2024,2,February,28,Wednesday,9,1,False
+2024-02-28,Bills,Mobile Recharge,2450,Expense,2024,2,February,28,Wednesday,9,1,False
+2024-02-29,Food,Coffee Shop,1150,Expense,2024,2,February,29,Thursday,9,1,False
+2024-02-29,Healthcare,Medicine,734,Expense,2024,2,February,29,Thursday,9,1,False
+2024-03-02,Bills,Internet Bill,1792,Expense,2024,3,March,2,Saturday,9,1,False
+2024-03-02,Food,Lunch Break,181,Expense,2024,3,March,2,Saturday,9,1,False
+2024-03-02,Salary,Monthly Salary,44333,Income,2024,3,March,2,Saturday,9,1,False
+2024-03-03,Gifts,Festival Bonus,1068,Income,2024,3,March,3,Sunday,9,1,False
+2024-03-03,Food,Lunch Break,909,Expense,2024,3,March,3,Sunday,9,1,False
+2024-03-04,Freelance,Consulting Fee,5100,Income,2024,3,March,4,Monday,10,1,False
+2024-03-05,Freelance,Consulting Fee,7262,Income,2024,3,March,5,Tuesday,10,1,False
+2024-03-05,Entertainment,Movie Ticket,1308,Expense,2024,3,March,5,Tuesday,10,1,False
+2024-03-05,Food,Coffee Shop,1371,Expense,2024,3,March,5,Tuesday,10,1,False
+2024-03-06,Food,Pizza Order,796,Expense,2024,3,March,6,Wednesday,10,1,False
+2024-03-06,Shopping,Shoes,4703,Expense,2024,3,March,6,Wednesday,10,1,True
+2024-03-06,Gifts,Cash Gift,5618,Income,2024,3,March,6,Wednesday,10,1,False
+2024-03-07,Shopping,Shoes,906,Expense,2024,3,March,7,Thursday,10,1,False
+2024-03-07,Transport,Uber Ride,486,Expense,2024,3,March,7,Thursday,10,1,False
+2024-03-07,Entertainment,Movie Ticket,1735,Expense,2024,3,March,7,Thursday,10,1,False
+2024-03-08,Bills,Internet Bill,2838,Expense,2024,3,March,8,Friday,10,1,False
+2024-03-08,Food,Pizza Order,537,Expense,2024,3,March,8,Friday,10,1,False
+2024-03-09,Healthcare,Doctor Visit,1158,Expense,2024,3,March,9,Saturday,10,1,False
+2024-03-09,Food,Grocery Shopping,1168,Expense,2024,3,March,9,Saturday,10,1,False
+2024-03-10,Food,Grocery Shopping,1778,Expense,2024,3,March,10,Sunday,10,1,False
+2024-03-11,Food,Grocery Shopping,1017,Expense,2024,3,March,11,Monday,11,1,False
+2024-03-12,Entertainment,Netflix Subscription,692,Expense,2024,3,March,12,Tuesday,11,1,False
+2024-03-13,Food,Lunch Break,644,Expense,2024,3,March,13,Wednesday,11,1,False
+2024-03-13,Food,Lunch Break,389,Expense,2024,3,March,13,Wednesday,11,1,False
+2024-03-14,Food,Lunch Break,555,Expense,2024,3,March,14,Thursday,11,1,False
+2024-03-14,Food,Pizza Order,1092,Expense,2024,3,March,14,Thursday,11,1,False
+2024-03-14,Healthcare,Doctor Visit,1588,Expense,2024,3,March,14,Thursday,11,1,False
+2024-03-15,Food,Grocery Shopping,893,Expense,2024,3,March,15,Friday,11,1,False
+2024-03-16,Bills,Internet Bill,8198,Expense,2024,3,March,16,Saturday,11,1,True
+2024-03-17,Transport,Taxi,267,Expense,2024,3,March,17,Sunday,11,1,False
+2024-03-18,Food,Pizza Order,1202,Expense,2024,3,March,18,Monday,12,1,False
+2024-03-20,Salary,Monthly Salary,38878,Income,2024,3,March,20,Wednesday,12,1,False
+2024-03-20,Food,Lunch Break,699,Expense,2024,3,March,20,Wednesday,12,1,False
+2024-03-21,Food,Grocery Shopping,1090,Expense,2024,3,March,21,Thursday,12,1,False
+2024-03-22,Shopping,Electronics,2987,Expense,2024,3,March,22,Friday,12,1,False
+2024-03-22,Bills,Internet Bill,2444,Expense,2024,3,March,22,Friday,12,1,False
+2024-03-23,Food,Coffee Shop,1101,Expense,2024,3,March,23,Saturday,12,1,False
+2024-03-23,Bills,Electricity Bill,2759,Expense,2024,3,March,23,Saturday,12,1,False
+2024-03-24,Transport,Uber Ride,127,Expense,2024,3,March,24,Sunday,12,1,False
+2024-03-25,Bills,Internet Bill,678,Expense,2024,3,March,25,Monday,13,1,False
+2024-03-28,Food,Lunch Break,1298,Expense,2024,3,March,28,Thursday,13,1,False
+2024-03-28,Shopping,Clothes,2965,Expense,2024,3,March,28,Thursday,13,1,False
+2024-03-29,Entertainment,Gaming,913,Expense,2024,3,March,29,Friday,13,1,False
+2024-03-30,Food,Lunch Break,309,Expense,2024,3,March,30,Saturday,13,1,False
+2024-03-30,Shopping,Home Decor,3521,Expense,2024,3,March,30,Saturday,13,1,True
+2024-03-30,Transport,Uber Ride,448,Expense,2024,3,March,30,Saturday,13,1,False
+2024-03-30,Food,Lunch Break,1140,Expense,2024,3,March,30,Saturday,13,1,False
+2024-03-31,Freelance,Consulting Fee,7144,Income,2024,3,March,31,Sunday,13,1,False
+2024-04-01,Food,Grocery Shopping,247,Expense,2024,4,April,1,Monday,14,2,False
+2024-04-03,Food,Coffee Shop,826,Expense,2024,4,April,3,Wednesday,14,2,False
+2024-04-05,Shopping,Home Decor,901,Expense,2024,4,April,5,Friday,14,2,False
+2024-04-08,Food,Restaurant Dinner,331,Expense,2024,4,April,8,Monday,15,2,False
+2024-04-08,Shopping,Home Decor,2267,Expense,2024,4,April,8,Monday,15,2,False
+2024-04-08,Food,Lunch Break,1041,Expense,2024,4,April,8,Monday,15,2,False
+2024-04-11,Food,Pizza Order,363,Expense,2024,4,April,11,Thursday,15,2,False
+2024-04-11,Food,Coffee Shop,144,Expense,2024,4,April,11,Thursday,15,2,False
+2024-04-12,Bills,Electricity Bill,1066,Expense,2024,4,April,12,Friday,15,2,False
+2024-04-12,Food,Restaurant Dinner,1154,Expense,2024,4,April,12,Friday,15,2,False
+2024-04-12,Bills,Internet Bill,2385,Expense,2024,4,April,12,Friday,15,2,False
+2024-04-12,Healthcare,Doctor Visit,1472,Expense,2024,4,April,12,Friday,15,2,False
+2024-04-14,Shopping,Home Decor,2362,Expense,2024,4,April,14,Sunday,15,2,False
+2024-04-14,Transport,Metro Card,645,Expense,2024,4,April,14,Sunday,15,2,False
+2024-04-15,Healthcare,Gym Membership,997,Expense,2024,4,April,15,Monday,16,2,False
+2024-04-16,Entertainment,Netflix Subscription,1765,Expense,2024,4,April,16,Tuesday,16,2,False
+2024-04-18,Salary,Bonus Payment,38295,Income,2024,4,April,18,Thursday,16,2,False
+2024-04-20,Healthcare,Gym Membership,1323,Expense,2024,4,April,20,Saturday,16,2,False
+2024-04-20,Transport,Fuel,474,Expense,2024,4,April,20,Saturday,16,2,False
+2024-04-22,Freelance,Consulting Fee,5917,Income,2024,4,April,22,Monday,17,2,False
+2024-04-22,Shopping,Clothes,658,Expense,2024,4,April,22,Monday,17,2,False
+2024-04-22,Transport,Uber Ride,162,Expense,2024,4,April,22,Monday,17,2,False
+2024-04-23,Shopping,Home Decor,4003,Expense,2024,4,April,23,Tuesday,17,2,True
+2024-04-24,Shopping,Electronics,529,Expense,2024,4,April,24,Wednesday,17,2,False
+2024-04-24,Food,Restaurant Dinner,445,Expense,2024,4,April,24,Wednesday,17,2,False
+2024-04-25,Bills,Water Bill,2058,Expense,2024,4,April,25,Thursday,17,2,False
+2024-04-26,Bills,Electricity Bill,2277,Expense,2024,4,April,26,Friday,17,2,False
+2024-04-26,Transport,Fuel,400,Expense,2024,4,April,26,Friday,17,2,False
+2024-04-27,Food,Pizza Order,114,Expense,2024,4,April,27,Saturday,17,2,False
+2024-04-28,Transport,Uber Ride,98,Expense,2024,4,April,28,Sunday,17,2,False
+2024-05-01,Transport,Fuel,203,Expense,2024,5,May,1,Wednesday,18,2,False
+2024-05-02,Food,Restaurant Dinner,318,Expense,2024,5,May,2,Thursday,18,2,False
+2024-05-03,Bills,Mobile Recharge,924,Expense,2024,5,May,3,Friday,18,2,False
+2024-05-04,Food,Grocery Shopping,1137,Expense,2024,5,May,4,Saturday,18,2,False
+2024-05-04,Food,Pizza Order,3829,Expense,2024,5,May,4,Saturday,18,2,True
+2024-05-04,Gifts,Cash Gift,2812,Income,2024,5,May,4,Saturday,18,2,False
+2024-05-04,Rent,Apartment Rent,8592,Expense,2024,5,May,4,Saturday,18,2,True
+2024-05-05,Rent,Room Rent,10681,Expense,2024,5,May,5,Sunday,18,2,True
+2024-05-06,Shopping,Home Decor,870,Expense,2024,5,May,6,Monday,19,2,False
+2024-05-07,Food,Lunch Break,902,Expense,2024,5,May,7,Tuesday,19,2,False
+2024-05-08,Food,Restaurant Dinner,1178,Expense,2024,5,May,8,Wednesday,19,2,False
+2024-05-09,Bills,Mobile Recharge,1962,Expense,2024,5,May,9,Thursday,19,2,False
+2024-05-09,Healthcare,Medicine,2685,Expense,2024,5,May,9,Thursday,19,2,False
+2024-05-10,Food,Lunch Break,2723,Expense,2024,5,May,10,Friday,19,2,False
+2024-05-11,Bills,Water Bill,2501,Expense,2024,5,May,11,Saturday,19,2,False
+2024-05-13,Shopping,Clothes,2135,Expense,2024,5,May,13,Monday,20,2,False
+2024-05-14,Bills,Water Bill,2254,Expense,2024,5,May,14,Tuesday,20,2,False
+2024-05-14,Bills,Mobile Recharge,2327,Expense,2024,5,May,14,Tuesday,20,2,False
+2024-05-15,Bills,Water Bill,2151,Expense,2024,5,May,15,Wednesday,20,2,False
+2024-05-16,Freelance,Project Payment,4473,Income,2024,5,May,16,Thursday,20,2,False
+2024-05-18,Salary,Monthly Salary,39450,Income,2024,5,May,18,Saturday,20,2,False
+2024-05-20,Shopping,Shoes,669,Expense,2024,5,May,20,Monday,21,2,False
+2024-05-20,Transport,Fuel,385,Expense,2024,5,May,20,Monday,21,2,False
+2024-05-22,Food,Coffee Shop,1248,Expense,2024,5,May,22,Wednesday,21,2,False
+2024-05-24,Bills,Water Bill,2904,Expense,2024,5,May,24,Friday,21,2,False
+2024-05-24,Bills,Internet Bill,2559,Expense,2024,5,May,24,Friday,21,2,False
+2024-05-24,Transport,Taxi,416,Expense,2024,5,May,24,Friday,21,2,False
+2024-05-25,Rent,Room Rent,10626,Expense,2024,5,May,25,Saturday,21,2,True
+2024-05-26,Transport,Taxi,394,Expense,2024,5,May,26,Sunday,21,2,False
+2024-05-26,Entertainment,Concert Ticket,1835,Expense,2024,5,May,26,Sunday,21,2,False
+2024-05-27,Freelance,Consulting Fee,2647,Income,2024,5,May,27,Monday,22,2,False
+2024-05-27,Transport,Uber Ride,350,Expense,2024,5,May,27,Monday,22,2,False
+2024-05-27,Shopping,Home Decor,1494,Expense,2024,5,May,27,Monday,22,2,False
+2024-05-27,Food,Coffee Shop,1435,Expense,2024,5,May,27,Monday,22,2,False
+2024-05-27,Transport,Uber Ride,377,Expense,2024,5,May,27,Monday,22,2,False
+2024-05-27,Shopping,Clothes,3480,Expense,2024,5,May,27,Monday,22,2,False
+2024-05-28,Food,Grocery Shopping,92,Expense,2024,5,May,28,Tuesday,22,2,False
+2024-05-28,Transport,Bus Ticket,23,Expense,2024,5,May,28,Tuesday,22,2,False
+2024-05-29,Food,Coffee Shop,640,Expense,2024,5,May,29,Wednesday,22,2,False
+2024-05-31,Food,Lunch Break,725,Expense,2024,5,May,31,Friday,22,2,False
+2024-06-01,Food,Grocery Shopping,659,Expense,2024,6,June,1,Saturday,22,2,False
+2024-06-01,Healthcare,Gym Membership,1078,Expense,2024,6,June,1,Saturday,22,2,False
+2024-06-02,Food,Grocery Shopping,1190,Expense,2024,6,June,2,Sunday,22,2,False
+2024-06-02,Entertainment,Gaming,1465,Expense,2024,6,June,2,Sunday,22,2,False
+2024-06-03,Food,Pizza Order,837,Expense,2024,6,June,3,Monday,23,2,False
+2024-06-03,Healthcare,Medicine,1552,Expense,2024,6,June,3,Monday,23,2,False
+2024-06-06,Food,Pizza Order,543,Expense,2024,6,June,6,Thursday,23,2,False
+2024-06-07,Freelance,Project Payment,8425,Income,2024,6,June,7,Friday,23,2,False
+2024-06-07,Freelance,Project Payment,7721,Income,2024,6,June,7,Friday,23,2,False
+2024-06-07,Bills,Internet Bill,636,Expense,2024,6,June,7,Friday,23,2,False
+2024-06-07,Food,Coffee Shop,488,Expense,2024,6,June,7,Friday,23,2,False
+2024-06-09,Food,Lunch Break,376,Expense,2024,6,June,9,Sunday,23,2,False
+2024-06-09,Shopping,Shoes,3266,Expense,2024,6,June,9,Sunday,23,2,False
+2024-06-10,Salary,Bonus Payment,38346,Income,2024,6,June,10,Monday,24,2,False
+2024-06-10,Transport,Taxi,53,Expense,2024,6,June,10,Monday,24,2,False
+2024-06-10,Food,Coffee Shop,1072,Expense,2024,6,June,10,Monday,24,2,False
+2024-06-12,Food,Restaurant Dinner,1312,Expense,2024,6,June,12,Wednesday,24,2,False
+2024-06-12,Food,Grocery Shopping,300,Expense,2024,6,June,12,Wednesday,24,2,False
+2024-06-13,Shopping,Home Decor,738,Expense,2024,6,June,13,Thursday,24,2,False
+2024-06-15,Bills,Water Bill,1701,Expense,2024,6,June,15,Saturday,24,2,False
+2024-06-15,Food,Restaurant Dinner,484,Expense,2024,6,June,15,Saturday,24,2,False
+2024-06-16,Transport,Bus Ticket,470,Expense,2024,6,June,16,Sunday,24,2,False
+2024-06-18,Food,Grocery Shopping,989,Expense,2024,6,June,18,Tuesday,25,2,False
+2024-06-18,Shopping,Clothes,3884,Expense,2024,6,June,18,Tuesday,25,2,True
+2024-06-18,Shopping,Clothes,3612,Expense,2024,6,June,18,Tuesday,25,2,True
+2024-06-19,Food,Restaurant Dinner,1409,Expense,2024,6,June,19,Wednesday,25,2,False
+2024-06-19,Transport,Uber Ride,1409,Expense,2024,6,June,19,Wednesday,25,2,False
+2024-06-19,Bills,Electricity Bill,812,Expense,2024,6,June,19,Wednesday,25,2,False
+2024-06-20,Food,Grocery Shopping,531,Expense,2024,6,June,20,Thursday,25,2,False
+2024-06-20,Transport,Metro Card,296,Expense,2024,6,June,20,Thursday,25,2,False
+2024-06-21,Food,Restaurant Dinner,828,Expense,2024,6,June,21,Friday,25,2,False
+2024-06-21,Shopping,Shoes,3512,Expense,2024,6,June,21,Friday,25,2,False
+2024-06-22,Freelance,Consulting Fee,6064,Income,2024,6,June,22,Saturday,25,2,False
+2024-06-23,Food,Restaurant Dinner,1270,Expense,2024,6,June,23,Sunday,25,2,False
+2024-06-24,Entertainment,Netflix Subscription,1484,Expense,2024,6,June,24,Monday,26,2,False
+2024-06-25,Transport,Taxi,165,Expense,2024,6,June,25,Tuesday,26,2,False
+2024-06-25,Freelance,Project Payment,3071,Income,2024,6,June,25,Tuesday,26,2,False
+2024-06-25,Freelance,Project Payment,8591,Income,2024,6,June,25,Tuesday,26,2,False
+2024-06-26,Salary,Monthly Salary,43501,Income,2024,6,June,26,Wednesday,26,2,False
+2024-06-28,Food,Coffee Shop,343,Expense,2024,6,June,28,Friday,26,2,False
+2024-06-29,Shopping,Electronics,2419,Expense,2024,6,June,29,Saturday,26,2,False
+2024-06-29,Food,Coffee Shop,848,Expense,2024,6,June,29,Saturday,26,2,False
+2024-06-30,Transport,Uber Ride,259,Expense,2024,6,June,30,Sunday,26,2,False
+2024-07-02,Food,Restaurant Dinner,561,Expense,2024,7,July,2,Tuesday,27,3,False
+2024-07-04,Food,Restaurant Dinner,1454,Expense,2024,7,July,4,Thursday,27,3,False
+2024-07-04,Food,Pizza Order,333,Expense,2024,7,July,4,Thursday,27,3,False
+2024-07-05,Entertainment,Movie Ticket,1635,Expense,2024,7,July,5,Friday,27,3,False
+2024-07-06,Transport,Uber Ride,352,Expense,2024,7,July,6,Saturday,27,3,False
+2024-07-07,Shopping,Shoes,4872,Expense,2024,7,July,7,Sunday,27,3,True
+2024-07-07,Healthcare,Doctor Visit,357,Expense,2024,7,July,7,Sunday,27,3,False
+2024-07-08,Transport,Taxi,186,Expense,2024,7,July,8,Monday,28,3,False
+2024-07-08,Shopping,Electronics,4625,Expense,2024,7,July,8,Monday,28,3,True
+2024-07-09,Bills,Mobile Recharge,2778,Expense,2024,7,July,9,Tuesday,28,3,False
+2024-07-09,Transport,Taxi,59,Expense,2024,7,July,9,Tuesday,28,3,False
+2024-07-10,Gifts,Festival Bonus,2066,Income,2024,7,July,10,Wednesday,28,3,False
+2024-07-11,Food,Grocery Shopping,1405,Expense,2024,7,July,11,Thursday,28,3,False
+2024-07-11,Food,Lunch Break,420,Expense,2024,7,July,11,Thursday,28,3,False
+2024-07-12,Entertainment,Concert Ticket,214,Expense,2024,7,July,12,Friday,28,3,False
+2024-07-13,Food,Coffee Shop,849,Expense,2024,7,July,13,Saturday,28,3,False
+2024-07-13,Freelance,Consulting Fee,7134,Income,2024,7,July,13,Saturday,28,3,False
+2024-07-14,Healthcare,Doctor Visit,960,Expense,2024,7,July,14,Sunday,28,3,False
+2024-07-14,Gifts,Cash Gift,2673,Income,2024,7,July,14,Sunday,28,3,False
+2024-07-16,Gifts,Festival Bonus,2035,Income,2024,7,July,16,Tuesday,29,3,False
+2024-07-16,Gifts,Birthday Gift,1123,Income,2024,7,July,16,Tuesday,29,3,False
+2024-07-18,Healthcare,Medicine,289,Expense,2024,7,July,18,Thursday,29,3,False
+2024-07-20,Entertainment,Movie Ticket,1590,Expense,2024,7,July,20,Saturday,29,3,False
+2024-07-20,Transport,Fuel,193,Expense,2024,7,July,20,Saturday,29,3,False
+2024-07-20,Entertainment,Netflix Subscription,593,Expense,2024,7,July,20,Saturday,29,3,False
+2024-07-21,Food,Lunch Break,56,Expense,2024,7,July,21,Sunday,29,3,False
+2024-07-22,Salary,Monthly Salary,38249,Income,2024,7,July,22,Monday,30,3,False
+2024-07-22,Bills,Mobile Recharge,1263,Expense,2024,7,July,22,Monday,30,3,False
+2024-07-22,Food,Grocery Shopping,881,Expense,2024,7,July,22,Monday,30,3,False
+2024-07-24,Rent,Monthly Rent Payment,10363,Expense,2024,7,July,24,Wednesday,30,3,True
+2024-07-26,Entertainment,Concert Ticket,100,Expense,2024,7,July,26,Friday,30,3,False
+2024-07-27,Shopping,Electronics,4096,Expense,2024,7,July,27,Saturday,30,3,True
+2024-07-28,Food,Lunch Break,820,Expense,2024,7,July,28,Sunday,30,3,False
+2024-07-29,Entertainment,Movie Ticket,1352,Expense,2024,7,July,29,Monday,31,3,False
+2024-07-30,Food,Coffee Shop,730,Expense,2024,7,July,30,Tuesday,31,3,False
+2024-07-31,Transport,Uber Ride,297,Expense,2024,7,July,31,Wednesday,31,3,False
+2024-07-31,Shopping,Home Decor,4208,Expense,2024,7,July,31,Wednesday,31,3,True
+2024-07-31,Transport,Uber Ride,423,Expense,2024,7,July,31,Wednesday,31,3,False
+2024-07-31,Shopping,Electronics,4057,Expense,2024,7,July,31,Wednesday,31,3,True
+2024-08-02,Food,Lunch Break,377,Expense,2024,8,August,2,Friday,31,3,False
+2024-08-04,Food,Pizza Order,997,Expense,2024,8,August,4,Sunday,31,3,False
+2024-08-04,Entertainment,Gaming,888,Expense,2024,8,August,4,Sunday,31,3,False
+2024-08-05,Food,Restaurant Dinner,510,Expense,2024,8,August,5,Monday,32,3,False
+2024-08-05,Food,Pizza Order,1475,Expense,2024,8,August,5,Monday,32,3,False
+2024-08-07,Food,Coffee Shop,772,Expense,2024,8,August,7,Wednesday,32,3,False
+2024-08-08,Bills,Water Bill,2984,Expense,2024,8,August,8,Thursday,32,3,False
+2024-08-08,Shopping,Home Decor,1678,Expense,2024,8,August,8,Thursday,32,3,False
+2024-08-11,Shopping,Electronics,4389,Expense,2024,8,August,11,Sunday,32,3,True
+2024-08-11,Education,Books,1200,Expense,2024,8,August,11,Sunday,32,3,False
+2024-08-11,Healthcare,Doctor Visit,1413,Expense,2024,8,August,11,Sunday,32,3,False
+2024-08-11,Healthcare,Medicine,698,Expense,2024,8,August,11,Sunday,32,3,False
+2024-08-12,Entertainment,Netflix Subscription,1348,Expense,2024,8,August,12,Monday,33,3,False
+2024-08-12,Food,Restaurant Dinner,131,Expense,2024,8,August,12,Monday,33,3,False
+2024-08-13,Food,Grocery Shopping,1690,Expense,2024,8,August,13,Tuesday,33,3,False
+2024-08-13,Transport,Metro Card,97,Expense,2024,8,August,13,Tuesday,33,3,False
+2024-08-14,Bills,Electricity Bill,2754,Expense,2024,8,August,14,Wednesday,33,3,False
+2024-08-14,Transport,Metro Card,129,Expense,2024,8,August,14,Wednesday,33,3,False
+2024-08-15,Food,Pizza Order,663,Expense,2024,8,August,15,Thursday,33,3,False
+2024-08-15,Shopping,Electronics,3877,Expense,2024,8,August,15,Thursday,33,3,True
+2024-08-16,Entertainment,Concert Ticket,1540,Expense,2024,8,August,16,Friday,33,3,False
+2024-08-16,Food,Coffee Shop,772,Expense,2024,8,August,16,Friday,33,3,False
+2024-08-17,Bills,Water Bill,881,Expense,2024,8,August,17,Saturday,33,3,False
+2024-08-18,Education,Books,1470,Expense,2024,8,August,18,Sunday,33,3,False
+2024-08-20,Transport,Bus Ticket,393,Expense,2024,8,August,20,Tuesday,34,3,False
+2024-08-20,Food,Pizza Order,900,Expense,2024,8,August,20,Tuesday,34,3,False
+2024-08-20,Transport,Taxi,403,Expense,2024,8,August,20,Tuesday,34,3,False
+2024-08-20,Food,Coffee Shop,566,Expense,2024,8,August,20,Tuesday,34,3,False
+2024-08-21,Food,Lunch Break,1105,Expense,2024,8,August,21,Wednesday,34,3,False
+2024-08-22,Food,Pizza Order,1073,Expense,2024,8,August,22,Thursday,34,3,False
+2024-08-22,Shopping,Clothes,4812,Expense,2024,8,August,22,Thursday,34,3,True
+2024-08-22,Transport,Uber Ride,404,Expense,2024,8,August,22,Thursday,34,3,False
+2024-08-23,Food,Lunch Break,771,Expense,2024,8,August,23,Friday,34,3,False
+2024-08-24,Salary,Bonus Payment,37522,Income,2024,8,August,24,Saturday,34,3,False
+2024-08-24,Transport,Taxi,116,Expense,2024,8,August,24,Saturday,34,3,False
+2024-08-24,Transport,Taxi,493,Expense,2024,8,August,24,Saturday,34,3,False
+2024-08-25,Education,Books,1451,Expense,2024,8,August,25,Sunday,34,3,False
+2024-08-25,Food,Restaurant Dinner,1292,Expense,2024,8,August,25,Sunday,34,3,False
+2024-08-26,Transport,Fuel,227,Expense,2024,8,August,26,Monday,35,3,False
+2024-08-26,Food,Restaurant Dinner,1011,Expense,2024,8,August,26,Monday,35,3,False
+2024-08-27,Rent,Monthly Rent Payment,9263,Expense,2024,8,August,27,Tuesday,35,3,True
+2024-08-29,Food,Lunch Break,1199,Expense,2024,8,August,29,Thursday,35,3,False
+2024-08-30,Food,Restaurant Dinner,1374,Expense,2024,8,August,30,Friday,35,3,False
+2024-08-30,Shopping,Shoes,4820,Expense,2024,8,August,30,Friday,35,3,True
+2024-08-30,Bills,Water Bill,1279,Expense,2024,8,August,30,Friday,35,3,False
+2024-08-30,Food,Grocery Shopping,511,Expense,2024,8,August,30,Friday,35,3,False
+2024-09-01,Transport,Bus Ticket,305,Expense,2024,9,September,1,Sunday,35,3,False
+2024-09-02,Entertainment,Movie Ticket,1675,Expense,2024,9,September,2,Monday,36,3,False
+2024-09-02,Education,Course Fee,718,Expense,2024,9,September,2,Monday,36,3,False
+2024-09-03,Food,Grocery Shopping,871,Expense,2024,9,September,3,Tuesday,36,3,False
+2024-09-03,Freelance,Consulting Fee,4417,Income,2024,9,September,3,Tuesday,36,3,False
+2024-09-04,Food,Coffee Shop,1452,Expense,2024,9,September,4,Wednesday,36,3,False
+2024-09-05,Shopping,Clothes,3592,Expense,2024,9,September,5,Thursday,36,3,True
+2024-09-06,Entertainment,Movie Ticket,1529,Expense,2024,9,September,6,Friday,36,3,False
+2024-09-06,Food,Coffee Shop,942,Expense,2024,9,September,6,Friday,36,3,False
+2024-09-07,Food,Pizza Order,1160,Expense,2024,9,September,7,Saturday,36,3,False
+2024-09-07,Entertainment,Gaming,592,Expense,2024,9,September,7,Saturday,36,3,False
+2024-09-07,Food,Pizza Order,1095,Expense,2024,9,September,7,Saturday,36,3,False
+2024-09-08,Shopping,Clothes,3833,Expense,2024,9,September,8,Sunday,36,3,True
+2024-09-11,Education,Books,1417,Expense,2024,9,September,11,Wednesday,37,3,False
+2024-09-12,Shopping,Electronics,622,Expense,2024,9,September,12,Thursday,37,3,False
+2024-09-13,Bills,Mobile Recharge,2579,Expense,2024,9,September,13,Friday,37,3,False
+2024-09-15,Food,Restaurant Dinner,1149,Expense,2024,9,September,15,Sunday,37,3,False
+2024-09-15,Shopping,Shoes,520,Expense,2024,9,September,15,Sunday,37,3,False
+2024-09-16,Food,Pizza Order,995,Expense,2024,9,September,16,Monday,38,3,False
+2024-09-17,Shopping,Shoes,3603,Expense,2024,9,September,17,Tuesday,38,3,True
+2024-09-17,Bills,Mobile Recharge,1059,Expense,2024,9,September,17,Tuesday,38,3,False
+2024-09-19,Entertainment,Movie Ticket,1025,Expense,2024,9,September,19,Thursday,38,3,False
+2024-09-20,Food,Lunch Break,1420,Expense,2024,9,September,20,Friday,38,3,False
+2024-09-20,Healthcare,Gym Membership,202,Expense,2024,9,September,20,Friday,38,3,False
+2024-09-22,Food,Grocery Shopping,387,Expense,2024,9,September,22,Sunday,38,3,False
+2024-09-22,Food,Pizza Order,219,Expense,2024,9,September,22,Sunday,38,3,False
+2024-09-23,Transport,Taxi,368,Expense,2024,9,September,23,Monday,39,3,False
+2024-09-25,Entertainment,Netflix Subscription,305,Expense,2024,9,September,25,Wednesday,39,3,False
+2024-09-25,Food,Pizza Order,202,Expense,2024,9,September,25,Wednesday,39,3,False
+2024-09-25,Food,Grocery Shopping,685,Expense,2024,9,September,25,Wednesday,39,3,False
+2024-09-25,Shopping,Electronics,3314,Expense,2024,9,September,25,Wednesday,39,3,False
+2024-09-26,Transport,Taxi,108,Expense,2024,9,September,26,Thursday,39,3,False
+2024-09-27,Food,Pizza Order,1183,Expense,2024,9,September,27,Friday,39,3,False
+2024-09-27,Transport,Fuel,417,Expense,2024,9,September,27,Friday,39,3,False
+2024-09-28,Entertainment,Netflix Subscription,1955,Expense,2024,9,September,28,Saturday,39,3,False
+2024-09-28,Food,Grocery Shopping,909,Expense,2024,9,September,28,Saturday,39,3,False
+2024-09-28,Entertainment,Netflix Subscription,658,Expense,2024,9,September,28,Saturday,39,3,False
+2024-09-29,Transport,Fuel,137,Expense,2024,9,September,29,Sunday,39,3,False
+2024-10-01,Bills,Water Bill,1280,Expense,2024,10,October,1,Tuesday,40,4,False
+2024-10-01,Freelance,Consulting Fee,2140,Income,2024,10,October,1,Tuesday,40,4,False
+2024-10-02,Bills,Internet Bill,2736,Expense,2024,10,October,2,Wednesday,40,4,False
+2024-10-02,Food,Restaurant Dinner,593,Expense,2024,10,October,2,Wednesday,40,4,False
+2024-10-03,Freelance,Project Payment,9556,Income,2024,10,October,3,Thursday,40,4,False
+2024-10-04,Food,Restaurant Dinner,190,Expense,2024,10,October,4,Friday,40,4,False
+2024-10-05,Transport,Metro Card,497,Expense,2024,10,October,5,Saturday,40,4,False
+2024-10-05,Shopping,Home Decor,12355,Expense,2024,10,October,5,Saturday,40,4,True
+2024-10-08,Entertainment,Concert Ticket,1925,Expense,2024,10,October,8,Tuesday,41,4,False
+2024-10-09,Food,Pizza Order,885,Expense,2024,10,October,9,Wednesday,41,4,False
+2024-10-09,Transport,Taxi,164,Expense,2024,10,October,9,Wednesday,41,4,False
+2024-10-10,Entertainment,Netflix Subscription,971,Expense,2024,10,October,10,Thursday,41,4,False
+2024-10-10,Food,Restaurant Dinner,627,Expense,2024,10,October,10,Thursday,41,4,False
+2024-10-10,Food,Pizza Order,1283,Expense,2024,10,October,10,Thursday,41,4,False
+2024-10-11,Food,Coffee Shop,441,Expense,2024,10,October,11,Friday,41,4,False
+2024-10-12,Entertainment,Concert Ticket,895,Expense,2024,10,October,12,Saturday,41,4,False
+2024-10-12,Shopping,Electronics,2527,Expense,2024,10,October,12,Saturday,41,4,False
+2024-10-12,Food,Coffee Shop,298,Expense,2024,10,October,12,Saturday,41,4,False
+2024-10-13,Education,Online Class,1132,Expense,2024,10,October,13,Sunday,41,4,False
+2024-10-13,Rent,Monthly Rent Payment,11305,Expense,2024,10,October,13,Sunday,41,4,True
+2024-10-13,Healthcare,Medicine,1851,Expense,2024,10,October,13,Sunday,41,4,False
+2024-10-16,Healthcare,Doctor Visit,1793,Expense,2024,10,October,16,Wednesday,42,4,False
+2024-10-16,Bills,Mobile Recharge,1922,Expense,2024,10,October,16,Wednesday,42,4,False
+2024-10-17,Food,Restaurant Dinner,364,Expense,2024,10,October,17,Thursday,42,4,False
+2024-10-18,Salary,Bonus Payment,42195,Income,2024,10,October,18,Friday,42,4,False
+2024-10-18,Shopping,Shoes,3304,Expense,2024,10,October,18,Friday,42,4,False
+2024-10-20,Food,Lunch Break,928,Expense,2024,10,October,20,Sunday,42,4,False
+2024-10-20,Food,Grocery Shopping,1030,Expense,2024,10,October,20,Sunday,42,4,False
+2024-10-21,Transport,Bus Ticket,227,Expense,2024,10,October,21,Monday,43,4,False
+2024-10-21,Food,Coffee Shop,1476,Expense,2024,10,October,21,Monday,43,4,False
+2024-10-22,Entertainment,Concert Ticket,1477,Expense,2024,10,October,22,Tuesday,43,4,False
+2024-10-22,Food,Grocery Shopping,155,Expense,2024,10,October,22,Tuesday,43,4,False
+2024-10-22,Entertainment,Concert Ticket,416,Expense,2024,10,October,22,Tuesday,43,4,False
+2024-10-22,Food,Coffee Shop,408,Expense,2024,10,October,22,Tuesday,43,4,False
+2024-10-23,Food,Coffee Shop,688,Expense,2024,10,October,23,Wednesday,43,4,False
+2024-10-27,Freelance,Consulting Fee,8264,Income,2024,10,October,27,Sunday,43,4,False
+2024-10-27,Bills,Internet Bill,2789,Expense,2024,10,October,27,Sunday,43,4,False
+2024-10-27,Food,Coffee Shop,918,Expense,2024,10,October,27,Sunday,43,4,False
+2024-10-30,Transport,Bus Ticket,444,Expense,2024,10,October,30,Wednesday,44,4,False
+2024-10-31,Shopping,Shoes,894,Expense,2024,10,October,31,Thursday,44,4,False
+2024-11-01,Rent,Apartment Rent,11961,Expense,2024,11,November,1,Friday,44,4,True
+2024-11-01,Food,Lunch Break,157,Expense,2024,11,November,1,Friday,44,4,False
+2024-11-02,Transport,Fuel,29,Expense,2024,11,November,2,Saturday,44,4,False
+2024-11-04,Shopping,Home Decor,1565,Expense,2024,11,November,4,Monday,45,4,False
+2024-11-05,Transport,Taxi,426,Expense,2024,11,November,5,Tuesday,45,4,False
+2024-11-05,Food,Lunch Break,138,Expense,2024,11,November,5,Tuesday,45,4,False
+2024-11-05,Rent,Room Rent,8617,Expense,2024,11,November,5,Tuesday,45,4,True
+2024-11-05,Food,Lunch Break,237,Expense,2024,11,November,5,Tuesday,45,4,False
+2024-11-06,Bills,Mobile Recharge,1397,Expense,2024,11,November,6,Wednesday,45,4,False
+2024-11-06,Bills,Internet Bill,1672,Expense,2024,11,November,6,Wednesday,45,4,False
+2024-11-07,Shopping,Electronics,4575,Expense,2024,11,November,7,Thursday,45,4,True
+2024-11-08,Rent,Apartment Rent,11921,Expense,2024,11,November,8,Friday,45,4,True
+2024-11-08,Healthcare,Gym Membership,349,Expense,2024,11,November,8,Friday,45,4,False
+2024-11-09,Bills,Water Bill,2567,Expense,2024,11,November,9,Saturday,45,4,False
+2024-11-10,Entertainment,Movie Ticket,887,Expense,2024,11,November,10,Sunday,45,4,False
+2024-11-10,Shopping,Home Decor,13773,Expense,2024,11,November,10,Sunday,45,4,True
+2024-11-10,Entertainment,Concert Ticket,1129,Expense,2024,11,November,10,Sunday,45,4,False
+2024-11-11,Bills,Water Bill,2704,Expense,2024,11,November,11,Monday,46,4,False
+2024-11-12,Rent,Monthly Rent Payment,10824,Expense,2024,11,November,12,Tuesday,46,4,True
+2024-11-13,Food,Lunch Break,1396,Expense,2024,11,November,13,Wednesday,46,4,False
+2024-11-15,Shopping,Clothes,1173,Expense,2024,11,November,15,Friday,46,4,False
+2024-11-16,Food,Grocery Shopping,1402,Expense,2024,11,November,16,Saturday,46,4,False
+2024-11-16,Shopping,Home Decor,4753,Expense,2024,11,November,16,Saturday,46,4,True
+2024-11-17,Shopping,Clothes,3162,Expense,2024,11,November,17,Sunday,46,4,False
+2024-11-17,Transport,Bus Ticket,245,Expense,2024,11,November,17,Sunday,46,4,False
+2024-11-18,Shopping,Home Decor,2160,Expense,2024,11,November,18,Monday,47,4,False
+2024-11-19,Entertainment,Netflix Subscription,595,Expense,2024,11,November,19,Tuesday,47,4,False
+2024-11-19,Transport,Fuel,160,Expense,2024,11,November,19,Tuesday,47,4,False
+2024-11-22,Food,Coffee Shop,572,Expense,2024,11,November,22,Friday,47,4,False
+2024-11-22,Food,Grocery Shopping,1117,Expense,2024,11,November,22,Friday,47,4,False
+2024-11-22,Healthcare,Doctor Visit,1205,Expense,2024,11,November,22,Friday,47,4,False
+2024-11-23,Entertainment,Concert Ticket,507,Expense,2024,11,November,23,Saturday,47,4,False
+2024-11-23,Food,Grocery Shopping,613,Expense,2024,11,November,23,Saturday,47,4,False
+2024-11-24,Rent,Monthly Rent Payment,9520,Expense,2024,11,November,24,Sunday,47,4,True
+2024-11-25,Shopping,Shoes,4496,Expense,2024,11,November,25,Monday,48,4,True
+2024-11-25,Bills,Electricity Bill,1023,Expense,2024,11,November,25,Monday,48,4,False
+2024-11-26,Shopping,Home Decor,4365,Expense,2024,11,November,26,Tuesday,48,4,True
+2024-11-26,Bills,Mobile Recharge,1467,Expense,2024,11,November,26,Tuesday,48,4,False
+2024-11-28,Transport,Bus Ticket,153,Expense,2024,11,November,28,Thursday,48,4,False
+2024-11-28,Transport,Bus Ticket,141,Expense,2024,11,November,28,Thursday,48,4,False
+2024-11-29,Food,Pizza Order,1221,Expense,2024,11,November,29,Friday,48,4,False
+2024-11-29,Entertainment,Movie Ticket,1195,Expense,2024,11,November,29,Friday,48,4,False
+2024-11-30,Gifts,Festival Bonus,629,Income,2024,11,November,30,Saturday,48,4,False
+2024-11-30,Healthcare,Gym Membership,442,Expense,2024,11,November,30,Saturday,48,4,False
+2024-12-01,Food,Lunch Break,1340,Expense,2024,12,December,1,Sunday,48,4,False
+2024-12-03,Entertainment,Movie Ticket,1349,Expense,2024,12,December,3,Tuesday,49,4,False
+2024-12-03,Food,Lunch Break,1436,Expense,2024,12,December,3,Tuesday,49,4,False
+2024-12-04,Shopping,Electronics,1908,Expense,2024,12,December,4,Wednesday,49,4,False
+2024-12-04,Transport,Taxi,535,Expense,2024,12,December,4,Wednesday,49,4,False
+2024-12-05,Food,Pizza Order,422,Expense,2024,12,December,5,Thursday,49,4,False
+2024-12-05,Food,Coffee Shop,1775,Expense,2024,12,December,5,Thursday,49,4,False
+2024-12-06,Salary,Monthly Salary,52185,Income,2024,12,December,6,Friday,49,4,False
+2024-12-07,Entertainment,Gaming,1617,Expense,2024,12,December,7,Saturday,49,4,False
+2024-12-08,Healthcare,Doctor Visit,2418,Expense,2024,12,December,8,Sunday,49,4,False
+2024-12-09,Shopping,Shoes,4924,Expense,2024,12,December,9,Monday,50,4,True
+2024-12-09,Food,Coffee Shop,1006,Expense,2024,12,December,9,Monday,50,4,False
+2024-12-10,Shopping,Electronics,679,Expense,2024,12,December,10,Tuesday,50,4,False
+2024-12-10,Shopping,Home Decor,1307,Expense,2024,12,December,10,Tuesday,50,4,False
+2024-12-12,Bills,Mobile Recharge,2765,Expense,2024,12,December,12,Thursday,50,4,False
+2024-12-12,Bills,Mobile Recharge,1575,Expense,2024,12,December,12,Thursday,50,4,False
+2024-12-13,Bills,Electricity Bill,1378,Expense,2024,12,December,13,Friday,50,4,False
+2024-12-13,Gifts,Birthday Gift,3504,Income,2024,12,December,13,Friday,50,4,False
+2024-12-14,Salary,Bonus Payment,57522,Income,2024,12,December,14,Saturday,50,4,False
+2024-12-14,Bills,Mobile Recharge,3508,Expense,2024,12,December,14,Saturday,50,4,False
+2024-12-14,Entertainment,Concert Ticket,470,Expense,2024,12,December,14,Saturday,50,4,False
+2024-12-14,Bills,Internet Bill,677,Expense,2024,12,December,14,Saturday,50,4,False
+2024-12-15,Freelance,Project Payment,6003,Income,2024,12,December,15,Sunday,50,4,False
+2024-12-15,Food,Coffee Shop,1617,Expense,2024,12,December,15,Sunday,50,4,False
+2024-12-16,Rent,Monthly Rent Payment,14102,Expense,2024,12,December,16,Monday,51,4,True
+2024-12-17,Shopping,Clothes,2358,Expense,2024,12,December,17,Tuesday,51,4,False
+2024-12-19,Food,Grocery Shopping,850,Expense,2024,12,December,19,Thursday,51,4,False
+2024-12-19,Shopping,Home Decor,3636,Expense,2024,12,December,19,Thursday,51,4,True
+2024-12-20,Transport,Taxi,79,Expense,2024,12,December,20,Friday,51,4,False
+2024-12-20,Food,Coffee Shop,1831,Expense,2024,12,December,20,Friday,51,4,False
+2024-12-21,Education,Course Fee,1696,Expense,2024,12,December,21,Saturday,51,4,False
+2024-12-22,Food,Pizza Order,1885,Expense,2024,12,December,22,Sunday,51,4,False
+2024-12-22,Food,Coffee Shop,403,Expense,2024,12,December,22,Sunday,51,4,False
+2024-12-22,Food,Pizza Order,1597,Expense,2024,12,December,22,Sunday,51,4,False
+2024-12-23,Food,Coffee Shop,1084,Expense,2024,12,December,23,Monday,52,4,False
+2024-12-24,Food,Lunch Break,1046,Expense,2024,12,December,24,Tuesday,52,4,False
+2024-12-24,Transport,Bus Ticket,206,Expense,2024,12,December,24,Tuesday,52,4,False
+2024-12-25,Food,Grocery Shopping,167,Expense,2024,12,December,25,Wednesday,52,4,False
+2024-12-27,Rent,Room Rent,22139,Expense,2024,12,December,27,Friday,52,4,True
+2024-12-27,Food,Coffee Shop,616,Expense,2024,12,December,27,Friday,52,4,False
+2024-12-28,Food,Restaurant Dinner,533,Expense,2024,12,December,28,Saturday,52,4,False
+2024-12-28,Food,Restaurant Dinner,646,Expense,2024,12,December,28,Saturday,52,4,False
+2024-12-28,Entertainment,Netflix Subscription,1393,Expense,2024,12,December,28,Saturday,52,4,False
+2024-12-30,Shopping,Electronics,2113,Expense,2024,12,December,30,Monday,1,4,False
+2024-12-30,Healthcare,Doctor Visit,2525,Expense,2024,12,December,30,Monday,1,4,False
